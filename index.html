@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="A clean, responsive calculator built with HTML, CSS and JavaScript.">
+  <title>Calc — Simple Calculator</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Calc home"><span class="brand-mark">∑</span><span>calc<span class="brand-dot">.</span></span></a>
+      <span class="top-note">A little math, made simple.</span>
+    </header>
+
+    <section class="workspace" aria-label="Calculator">
+      <div class="intro">
+        <p class="eyebrow">EVERYDAY CALCULATOR</p>
+        <h1>Numbers made<br><span>effortless.</span></h1>
+        <p class="intro-copy">A focused space for quick calculations.<br>No clutter, just clarity.</p>
+        <div class="keyboard-hint"><span class="keycap">0–9</span> type numbers <span class="hint-separator">·</span> <span class="keycap">Enter</span> calculate</div>
+      </div>
+
+      <div class="calculator">
+        <div class="calc-top"><span>STANDARD</span><span class="status-dot"></span></div>
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="expression" id="expression"></div>
+          <output class="result" id="display">0</output>
+        </div>
+        <div class="keys" id="keys">
+          <button class="key utility" data-action="clear" type="button">AC</button>
+          <button class="key utility" data-action="delete" type="button" aria-label="Delete last digit">DEL</button>
+          <button class="key utility" data-action="percent" type="button">%</button>
+          <button class="key operator" data-value="÷" type="button" aria-label="Divide">÷</button>
+
+          <button class="key" data-value="7" type="button">7</button>
+          <button class="key" data-value="8" type="button">8</button>
+          <button class="key" data-value="9" type="button">9</button>
+          <button class="key operator" data-value="×" type="button" aria-label="Multiply">×</button>
+
+          <button class="key" data-value="4" type="button">4</button>
+          <button class="key" data-value="5" type="button">5</button>
+          <button class="key" data-value="6" type="button">6</button>
+          <button class="key operator" data-value="−" type="button" aria-label="Subtract">−</button>
+
+          <button class="key" data-value="1" type="button">1</button>
+          <button class="key" data-value="2" type="button">2</button>
+          <button class="key" data-value="3" type="button">3</button>
+          <button class="key operator" data-value="+" type="button">+</button>
+
+          <button class="key zero" data-value="0" type="button">0</button>
+          <button class="key" data-value="." type="button">.</button>
+          <button class="key equals" data-action="equals" type="button" aria-label="Calculate result">=</button>
+        </div>
+        <p class="calc-foot">YOUR DAILY MATH COMPANION</p>
+      </div>
+    </section>
+    <footer class="footer"><span>Designed for clarity.</span><span>HTML · CSS · JavaScript</span></footer>
+  </main>
+</body>
+</html>
